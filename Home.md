@@ -1,4 +1,4 @@
-# Welcome to the **MoreThanLess** Project wiki!
+# Welcome to MoreThanLess Project wiki!
 ***
 
 
