@@ -1,0 +1,1 @@
+During the first week we decided about the group name and discussed about some _possible_ project ideas.
