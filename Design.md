@@ -1,1 +1,1 @@
-![](file:///home/fjoralba/Desktop/screenshot-fjoralbagolikja%20proto%20io%202016-05-02%2023-45-57.png)
+![](https://www.facebook.com/photo.php?fbid=10201769706561199&set=pcb.10201769706721203&type=3&theater)
